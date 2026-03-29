@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_background">
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:fillViewport="true" android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="24dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="📖 Notes" android:textSize="24sp" android:textStyle="bold"
+                android:textColor="#2D2D3A" android:layout_marginBottom="18dp" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@drawable/card_bg"
+                android:elevation="4dp" android:padding="20dp" android:layout_marginBottom="18dp">
+                <EditText android:id="@+id/noteInput" android:layout_width="match_parent"
+                    android:layout_height="90dp" android:hint="Write your note here..."
+                    android:gravity="top|start" android:background="@drawable/edittext_bg"
+                    android:textSize="14sp" android:inputType="textMultiLine"
+                    android:layout_marginBottom="12dp" />
+                <Button android:id="@+id/saveNoteBtn" android:layout_width="match_parent"
+                    android:layout_height="48dp" android:text="Save Note" android:textAllCaps="false"
+                    android:textSize="15sp" android:textColor="#FFFFFF"
+                    android:background="@drawable/btn_primary_bg" android:elevation="4dp" />
+            </LinearLayout>
+
+            <TextView android:id="@+id/emptyNotesText" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="No notes yet."
+                android:textSize="13sp" android:textColor="#8E8E9A" android:textAlignment="center"
+                android:visibility="gone" android:padding="24dp" />
+
+            <LinearLayout android:id="@+id/notesContainer" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="vertical" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="64dp"
+            android:orientation="horizontal" android:background="@drawable/bottom_nav_bg"
+            android:elevation="12dp" android:gravity="center_vertical"
+            android:paddingStart="10dp" android:paddingEnd="10dp">
+            <LinearLayout android:id="@+id/navCycle" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:clickable="true" android:focusable="true">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🔄" android:textSize="20sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Cycle" android:textSize="11sp" android:textColor="#B5B5C3" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/navCalendar" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:clickable="true" android:focusable="true">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="📅" android:textSize="20sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Calendar" android:textSize="11sp" android:textColor="#B5B5C3" />
+            </LinearLayout>
+            <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            <LinearLayout android:id="@+id/navReports" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:clickable="true" android:focusable="true">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="📊" android:textSize="20sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Reports" android:textSize="11sp" android:textColor="#B5B5C3" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="📖" android:textSize="20sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Read" android:textSize="11sp" android:textColor="#EC4899" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/fabAdd" android:layout_width="58dp" android:layout_height="58dp"
+            android:layout_gravity="center_horizontal" android:layout_marginTop="-18dp"
+            android:gravity="center" android:text="+" android:textSize="28sp" android:textColor="#FFFFFF"
+            android:textStyle="bold" android:background="@drawable/fab_bg" android:elevation="14dp"
+            android:clickable="true" android:focusable="true" />
+    </FrameLayout>
+</LinearLayout>

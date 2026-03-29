@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_background">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="📈 Statistics" android:textSize="24sp" android:textStyle="bold"
+                android:textColor="#2D2D3A" android:layout_marginBottom="20dp" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="14dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:layout_marginEnd="7dp" android:orientation="vertical"
+                    android:background="@drawable/gradient_card_pink" android:elevation="4dp"
+                    android:padding="22dp" android:gravity="center">
+                    <TextView android:id="@+id/totalPeriodsText" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0" android:textSize="34sp"
+                        android:textStyle="bold" android:textColor="#FFFFFF" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Periods Logged" android:textSize="12sp" android:textColor="#DDFFFFFF"
+                        android:layout_marginTop="4dp" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:layout_marginStart="7dp" android:orientation="vertical"
+                    android:background="@drawable/gradient_card_purple" android:elevation="4dp"
+                    android:padding="22dp" android:gravity="center">
+                    <TextView android:id="@+id/avgCycleLengthText" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="-- days" android:textSize="26sp"
+                        android:textStyle="bold" android:textColor="#FFFFFF" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Avg Cycle" android:textSize="12sp" android:textColor="#DDFFFFFF"
+                        android:layout_marginTop="4dp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/card_bg" android:elevation="4dp" android:padding="22dp">
+                <TextView android:id="@+id/statsStatusText" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Log periods to see statistics."
+                    android:textSize="14sp" android:textColor="#2D2D3A" android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="64dp"
+            android:orientation="horizontal" android:background="@drawable/bottom_nav_bg"
+            android:elevation="12dp" android:gravity="center_vertical"
+            android:paddingStart="10dp" android:paddingEnd="10dp">
+            <LinearLayout android:id="@+id/navCycle" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:clickable="true" android:focusable="true">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🔄" android:textSize="20sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Cycle" android:textSize="11sp" android:textColor="#B5B5C3" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/navCalendar" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:clickable="true" android:focusable="true">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="📅" android:textSize="20sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Calendar" android:textSize="11sp" android:textColor="#B5B5C3" />
+            </LinearLayout>
+            <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="📊" android:textSize="20sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Reports" android:textSize="11sp" android:textColor="#EC4899" android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/navRead" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:clickable="true" android:focusable="true">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="📖" android:textSize="20sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Read" android:textSize="11sp" android:textColor="#B5B5C3" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/fabAdd" android:layout_width="58dp" android:layout_height="58dp"
+            android:layout_gravity="center_horizontal" android:layout_marginTop="-18dp"
+            android:gravity="center" android:text="+" android:textSize="28sp" android:textColor="#FFFFFF"
+            android:textStyle="bold" android:background="@drawable/fab_bg" android:elevation="14dp"
+            android:clickable="true" android:focusable="true" />
+    </FrameLayout>
+</LinearLayout>

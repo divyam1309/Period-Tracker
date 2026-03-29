@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/gradient_background">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📝 Log Period"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#2D2D3A"
+        android:layout_marginBottom="6dp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Record your cycle start date and length"
+        android:textSize="13sp"
+        android:textColor="#8E8E9A"
+        android:layout_marginBottom="24dp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@drawable/card_bg"
+        android:padding="20dp" android:elevation="4dp" android:layout_marginBottom="14dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Start Date" android:textSize="13sp" android:textStyle="bold"
+            android:textColor="#2D2D3A" android:layout_marginBottom="10dp" />
+        <Button android:id="@+id/pickDateBtn" android:layout_width="match_parent" android:layout_height="48dp"
+            android:text="Select Date" android:textAllCaps="false" android:textColor="#A855F7"
+            android:textSize="15sp" android:background="@drawable/edittext_bg" />
+        <TextView android:id="@+id/selectedDateText" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="No date selected"
+            android:textSize="12sp" android:textColor="#8E8E9A" android:layout_marginTop="8dp" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@drawable/card_bg"
+        android:padding="20dp" android:elevation="4dp" android:layout_marginBottom="24dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Cycle Length (days)" android:textSize="13sp" android:textStyle="bold"
+            android:textColor="#2D2D3A" android:layout_marginBottom="10dp" />
+        <EditText android:id="@+id/cycleLength" android:layout_width="match_parent"
+            android:layout_height="48dp" android:hint="e.g. 28" android:inputType="number"
+            android:background="@drawable/edittext_bg" android:textSize="15sp" />
+    </LinearLayout>
+
+    <Button android:id="@+id/saveBtn" android:layout_width="match_parent" android:layout_height="54dp"
+        android:text="Save Period" android:textAllCaps="false" android:textSize="17sp"
+        android:textColor="#FFFFFF" android:background="@drawable/btn_primary_bg" android:elevation="6dp" />
+</LinearLayout>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/gradient_background">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="🔮 Cycle Predictions" android:textSize="24sp" android:textStyle="bold"
+        android:textColor="#2D2D3A" android:layout_marginBottom="6dp" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Based on your logged data" android:textSize="13sp"
+        android:textColor="#8E8E9A" android:layout_marginBottom="24dp" />
+
+    <!-- Next Period Card -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@drawable/gradient_header"
+        android:padding="22dp" android:elevation="6dp" android:layout_marginBottom="14dp">
+        <TextView android:id="@+id/predictionText" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Next Period: --"
+            android:textSize="19sp" android:textStyle="bold" android:textColor="#FFFFFF" />
+        <TextView android:id="@+id/statusText" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="15sp"
+            android:textColor="#CCFFFFFF" android:layout_marginTop="6dp" />
+    </LinearLayout>
+
+    <!-- Ovulation Card -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@drawable/card_bg"
+        android:padding="20dp" android:elevation="4dp" android:layout_marginBottom="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🥚 Ovulation" android:textSize="15sp" android:textStyle="bold"
+            android:textColor="#2D2D3A" android:layout_marginBottom="6dp" />
+        <TextView android:id="@+id/ovulationText" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="14sp" android:textColor="#8E8E9A" />
+    </LinearLayout>
+
+    <!-- Fertile Window Card -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@drawable/card_bg"
+        android:padding="20dp" android:elevation="4dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🌸 Fertile Window" android:textSize="15sp" android:textStyle="bold"
+            android:textColor="#2D2D3A" android:layout_marginBottom="6dp" />
+        <TextView android:id="@+id/fertileWindowText" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="14sp" android:textColor="#8E8E9A" />
+    </LinearLayout>
+</LinearLayout>

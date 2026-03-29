@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.periodtracker">
+
+    <application
+        android:allowBackup="true"
+        android:label="Period Tracker"
+        android:icon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+        <activity android:name=".CalendarActivity" android:exported="false"/>
+        <activity android:name=".HistoryActivity" android:exported="false"/>
+        <activity android:name=".StatisticsActivity" android:exported="false"/>
+        <activity android:name=".ReminderActivity" android:exported="false"/>
+        <activity android:name=".SettingsActivity" android:exported="false"/>
+        <activity android:name=".ProfileSetupActivity" android:exported="false"/>
+        <activity android:name=".PredictionActivity" android:exported="false"/>
+        <activity android:name=".NotesActivity" android:exported="false"/>
+        <activity android:name=".SymptomsActivity" android:exported="false"/>
+        <activity android:name=".LogPeriodActivity" android:exported="false"/>
+        <activity android:name=".DashboardActivity" android:exported="false"/>
+        <activity android:name=".OnboardingActivity" android:exported="false"/>
+        <activity android:name=".ChatActivity" android:exported="false"/>
+        <activity android:name=".MoodActivity" android:exported="false"/>
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

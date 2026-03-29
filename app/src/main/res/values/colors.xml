@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_start">#EFE3F7</color>
+    <color name="bg_end">#FCE8F0</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="accent_purple">#A855F7</color>
+    <color name="accent_purple_dark">#7C3AED</color>
+    <color name="accent_purple_light">#D8B4FE</color>
+    <color name="accent_purple_vlight">#E8D5F5</color>
+    <color name="accent_pink">#EC4899</color>
+    <color name="accent_pink_light">#F9A8D4</color>
+    <color name="accent_teal">#5EEAD4</color>
+    <color name="accent_teal_light">#CCFBF1</color>
+    <color name="text_dark">#2D2D3A</color>
+    <color name="text_gray">#8E8E9A</color>
+    <color name="text_light_gray">#B5B5C3</color>
+    <color name="nav_active">#EC4899</color>
+    <color name="nav_inactive">#B5B5C3</color>
+    <color name="period_pink">#F472B6</color>
+    <color name="chart_bar_light">#E0D0F0</color>
+    <color name="white">#FFFFFF</color>
+</resources>

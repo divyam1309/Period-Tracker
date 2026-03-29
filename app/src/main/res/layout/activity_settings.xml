@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/gradient_background">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="⚙️ Settings" android:textSize="24sp" android:textStyle="bold"
+        android:textColor="#2D2D3A" android:layout_marginBottom="22dp" />
+
+    <LinearLayout android:id="@+id/settingsProfileCard" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal"
+        android:background="@drawable/card_bg" android:elevation="4dp" android:padding="22dp"
+        android:gravity="center_vertical" android:clickable="true" android:focusable="true"
+        android:layout_marginBottom="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="👤" android:textSize="26sp" android:layout_marginEnd="16dp" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Profile" android:textSize="16sp" android:textStyle="bold" android:textColor="#2D2D3A" />
+            <TextView android:id="@+id/profileSummaryText" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Set up your profile"
+                android:textSize="12sp" android:textColor="#8E8E9A" android:layout_marginTop="2dp" />
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="›" android:textSize="24sp" android:textColor="#D8B4FE" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/settingsReminderCard" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal"
+        android:background="@drawable/card_bg" android:elevation="4dp" android:padding="22dp"
+        android:gravity="center_vertical" android:clickable="true" android:focusable="true"
+        android:layout_marginBottom="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="⏰" android:textSize="26sp" android:layout_marginEnd="16dp" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Reminders" android:textSize="16sp" android:textStyle="bold" android:textColor="#2D2D3A" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Manage notifications" android:textSize="12sp"
+                android:textColor="#8E8E9A" android:layout_marginTop="2dp" />
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="›" android:textSize="24sp" android:textColor="#D8B4FE" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/settingsHistoryCard" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal"
+        android:background="@drawable/card_bg" android:elevation="4dp" android:padding="22dp"
+        android:gravity="center_vertical" android:clickable="true" android:focusable="true"
+        android:layout_marginBottom="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="📊" android:textSize="26sp" android:layout_marginEnd="16dp" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Cycle History" android:textSize="16sp" android:textStyle="bold" android:textColor="#2D2D3A" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="View past periods" android:textSize="12sp"
+                android:textColor="#8E8E9A" android:layout_marginTop="2dp" />
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="›" android:textSize="24sp" android:textColor="#D8B4FE" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/settingsAboutCard" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal"
+        android:background="@drawable/card_bg" android:elevation="4dp" android:padding="22dp"
+        android:gravity="center_vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="ℹ️" android:textSize="26sp" android:layout_marginEnd="16dp" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="About" android:textSize="16sp" android:textStyle="bold" android:textColor="#2D2D3A" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Period Tracker v1.0" android:textSize="12sp"
+                android:textColor="#8E8E9A" android:layout_marginTop="2dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

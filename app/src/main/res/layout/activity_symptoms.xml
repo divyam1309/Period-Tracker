@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🩺 Log Symptoms" android:textSize="24sp" android:textStyle="bold"
+            android:textColor="#2D2D3A" android:layout_marginBottom="6dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Select any symptoms you are experiencing today"
+            android:textSize="13sp" android:textColor="#8E8E9A" android:layout_marginBottom="22dp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg"
+            android:elevation="4dp" android:padding="22dp" android:layout_marginBottom="20dp">
+
+            <CheckBox android:id="@+id/cbCramps" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="  😣  Cramps" android:textSize="15sp" android:textColor="#2D2D3A"
+                android:buttonTint="#A855F7" android:paddingTop="8dp" android:paddingBottom="8dp" />
+            <CheckBox android:id="@+id/cbHeadache" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="  🤕  Headache" android:textSize="15sp" android:textColor="#2D2D3A"
+                android:buttonTint="#A855F7" android:paddingTop="8dp" android:paddingBottom="8dp" />
+            <CheckBox android:id="@+id/cbMoodSwings" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="  😔  Mood Swings" android:textSize="15sp" android:textColor="#2D2D3A"
+                android:buttonTint="#A855F7" android:paddingTop="8dp" android:paddingBottom="8dp" />
+            <CheckBox android:id="@+id/cbFatigue" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="  😴  Fatigue" android:textSize="15sp" android:textColor="#2D2D3A"
+                android:buttonTint="#A855F7" android:paddingTop="8dp" android:paddingBottom="8dp" />
+            <CheckBox android:id="@+id/cbBloating" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="  🫧  Bloating" android:textSize="15sp" android:textColor="#2D2D3A"
+                android:buttonTint="#A855F7" android:paddingTop="8dp" android:paddingBottom="8dp" />
+            <CheckBox android:id="@+id/cbBackPain" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="  💆  Back Pain" android:textSize="15sp" android:textColor="#2D2D3A"
+                android:buttonTint="#A855F7" android:paddingTop="8dp" android:paddingBottom="8dp" />
+        </LinearLayout>
+
+        <Button android:id="@+id/saveSymptomsBtn" android:layout_width="match_parent" android:layout_height="54dp"
+            android:text="Save Symptoms" android:textAllCaps="false" android:textSize="17sp"
+            android:textColor="#FFFFFF" android:background="@drawable/btn_primary_bg" android:elevation="6dp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,202 @@
+﻿--------- beginning of main
+03-14 19:44:16.650  1013 29256 W mHalFDVT: (29256)[halFDUninit] FD HAL Object is already uninited...
+03-14 19:44:16.652  1013 29256 I mtkcam-ppl_fbm: [~FrameBufferManagerImpl] + mDebuggeeCookie:0xb4000078a783b528
+03-14 19:44:16.652  1013 29256 I mtkcam-ppl_fbm: [~FrameBufferManagerImpl] -
+03-14 19:44:16.656  1013 29256 I MtkCam/ppl_context: [onLastStrongRef] - <4Cell/1>
+03-14 19:44:16.656  1013 29256 I mtkcam-FeatureSettingPolicy: [~FeatureSettingPolicy] (0xb4000079a78c3350) dtor
+03-14 19:44:16.659   834   834 I OriginChannel: activate: [5,0]
+03-14 19:44:16.660   834   834 I OriginChannel: activate: [4,0]
+03-14 19:44:16.663   834   834 I OriginChannel: batch: [1,10000000,2000000000]
+03-14 19:44:16.665  1013 29256 I FlashHal: setFlashOff().
+03-14 19:44:16.665  1013 29256 I FlashHal: setFlashOff(): sensorDev(2) not available.
+03-14 19:44:16.665  1013 29256 I StrobeDrvFlashlight: setCharger(): ready(0).
+03-14 19:44:16.665  1013 29256 I StrobeDrvFlashlight: setCharger(): time(263154067).
+03-14 19:44:16.665  1013 29256 I FlashHal: uninit().
+03-14 19:44:16.665  1013 29256 I FlickerHal: uninit(). m_sensorDev(2)
+03-14 19:44:16.665  1013 29256 I FlickerPlatformAdapter: releaseBuf(). Release buf success.
+03-14 19:44:16.665  1013 29256 W MtkCam/SensorProviderService: (29256)[disableSensor] Invalid parameter
+03-14 19:44:16.665  1013 29256 W MtkCam/SensorProviderService: (29256)[disableSensor] Invalid parameter
+03-14 19:44:16.665  1013 29256 W MtkCam/SensorProviderService: (29256)[disableSensor] Invalid parameter
+03-14 19:44:16.665  1013 29256 I MtkCam/SensorProviderService: (29256)[join] wait thread terminated signal...
+03-14 19:44:16.665  1013 29197 I MtkCam/SensorProviderService: (29197)[_threadLoop] receive exit request, break from thread loop
+03-14 19:44:16.665  1013 29197 I MtkCam/SensorProviderService: (29197)[_threadLoop] leave thread loop, instance:0xb40000796782e688
+03-14 19:44:16.665  1013 29256 I MtkCam/SensorProviderService: (29256)[~SensorProviderService] terminated work thread.
+03-14 19:44:16.665  1013 29256 I BpBinder: onLastStrongRef automatically unlinking death recipients: android.frameworks.sensorservice.ISensorManager
+03-14 19:44:16.665  1013 29256 I MtkCam/ppl_plugin: [~PipelinePlugin] Yuv: dtor(0xb40000799782ba58)
+03-14 19:44:16.665  1013 29256 I MtkCam/ppl_plugin: [~PipelinePlugin] remove plugin(0x0), hash:194416155, mInstances size:0
+03-14 19:44:16.665  1013 29256 I MtkCam/ppl_plugin: [~PipelinePlugin] Raw: dtor(0xb400007997826678)
+03-14 19:44:16.665  1013 29256 I MtkCam/ppl_plugin: [~PipelinePlugin] remove plugin(0x0), hash:194416155, mInstances size:0
+03-14 19:44:16.665  1013 29256 I MtkCam/ppl_plugin: [~PipelinePlugin] MultiFrame: dtor(0xb400007997821c38)
+03-14 19:44:16.665  1013 29256 I MtkCam/ppl_plugin: [~PipelinePlugin] remove plugin(0x0), hash:194416155, mInstances size:0
+03-14 19:44:16.665  1013 29256 I mtkcam-pipelinemodel: [operator()] destroying mSession -
+03-14 19:44:16.665  1013  1013 I mtkcam-pipelinemodel: [close] -
+03-14 19:44:16.665  1013  1013 W mtkcam-devicesessionpolicy: [1:DeviceSessionPolicy::destroy] not implement yet.
+03-14 19:44:16.665  1013  1013 W mtkcam-dev3-utils: [destroy] AppConfigUtil::destroy
+03-14 19:44:16.666  1013  1013 I mtkcam-dev3: [1-session::tryRunCommandLocked] Run command onCloseLocked -
+03-14 19:44:16.666  1013  1013 W mtkcam-dev3: [1-session-cmd::~CommandHandler] dtor
+03-14 19:44:16.666  1013  1013 I mtkcam-devicemgr: [detachOpenDeviceLocked] device: device@1.1/internal/1 openTimestamp:03-14 19:44:16.080
+03-14 19:44:16.666  1013  1013 I mtkpower_client: perf_lock_rel, hdl:126168, tid:1013
+03-14 19:44:16.667  1013  1013 I mtkpower_client: perf_lock_rel, hdl:126162, tid:1013
+03-14 19:44:16.667   848   935 I libPowerHal: [perfLockRel] hdl:126168, idx:7
+03-14 19:44:16.667   848   935 I libPowerHal: [perfLockRel] Done for hdl : 126168
+03-14 19:44:16.668  1013  1013 I mtkpower_client: perf_lock_rel, hdl:126164, tid:1013
+03-14 19:44:16.668   848   935 I libPowerHal: [perfLockRel] hdl:126162, idx:0
+03-14 19:44:16.668   848   935 I libPowerHal: [PD] binder:1013_2 update cmd:1404300 param:0, pr:6
+03-14 19:44:16.668   848   935 I libPowerHal: [PD] binder:1013_2 update cmd:1404100 param:0, pr:6
+03-14 19:44:16.668   848   935 I libPowerHal: [PD] binder:1013_2 update cmd:1010100 param:0, pr:6
+03-14 19:44:16.668   848   935 I libPowerHal: [PD] (more) /sys/kernel/cm_mgr/dbg_cm_mgr set +prefix:cm_mgr_camera_enable 0;
+03-14 19:44:16.668   848   935 I libPowerHal: [PD] binder:1013_2 update cmd:2064400 param:1, pr:6
+03-14 19:44:16.668   848   935 I libPowerHal: [PD] binder:1013_2 update cmd:2004300 param:0, pr:6
+03-14 19:44:16.668   848   935 I libPowerHal: [PD] binder:1013_2 update cmd:2004600 param:0, pr:6
+03-14 19:44:16.669   848   935 I libPowerHal: [perfLockRel] Done for hdl : 126162
+03-14 19:44:16.669  1013  1013 I mtkcam-dev3: [1-session::close] -
+03-14 19:44:16.669   848   935 I libPowerHal: [perfLockRel] hdl:126164, idx:2
+03-14 19:44:16.669   848   935 I libPowerHal: [PD] binder:1013_2 update cmd:240c000 param:50, pr:6
+03-14 19:44:16.670  1013  1013 I mtkcam_hal_aidl_device: [1-aidl-session::~AidlCameraDeviceSession] dtor
+03-14 19:44:16.670  1013  1013 I mtkcam_hal_aidl_device: [1-aidl-callback::~AidlCameraDeviceCallback] dtor
+03-14 19:44:16.670   848   935 I libPowerHal: [perfLockRel] Done for hdl : 126164
+03-14 19:44:16.671   990  5941 I CameraLatencyHistogram: Stream 0 dequeueBuffer latency histogram (7) samples:
+03-14 19:44:16.671   990  5941 I CameraLatencyHistogram:         5     10     15     20     25     30     35     40     45    inf (max ms)
+03-14 19:44:16.671   990  5941 I CameraLatencyHistogram:      100.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00 (%)
+03-14 19:44:16.671   990  5941 I Camera3-Device: disconnectImpl: X
+03-14 19:44:16.672   990  5941 W IPCThreadState: Sending oneway calls to frozen process.
+03-14 19:44:16.672   990  5941 I CameraService: disconnect: Disconnected client for camera 1 for PID 3054
+03-14 19:44:16.673  3054 17580 I gaze    : Trying to close camera
+03-14 19:44:16.673  3054 17580 I gaze    : Camera closed
+03-14 19:44:16.783   846   926 I libPerfCtl: xgfGetFPS pid:990 fps:-1
+03-14 19:44:16.783   846   926 I libPerfCtl: xgfGetFPS pid:1846 fps:-1
+--------- beginning of system
+03-14 19:44:16.986  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:16.986  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:16.987  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:16.987  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:17.081   848   935 I mtkpower@impl: [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:126163
+03-14 19:44:17.081   848   935 I libPowerHal: [perfLockRel] hdl:126163, idx:1
+03-14 19:44:17.081   848   935 E libPowerHal: Could not open '/proc/ppm/policy/userlimit_cpu_core'
+03-14 19:44:17.081   848   935 E libPowerHal: error : 2, No such file or directory
+03-14 19:44:17.081   848   935 I libPowerHal: binder:1013_2: ppmall set cpu core: -1 -1 -1 -1
+03-14 19:44:17.081   848   935 I libPowerHal: [perfLockRel] Done for hdl : 126163
+03-14 19:44:17.467 27627 27627 I WifiHAL : feature_set=0x8488341a
+03-14 19:44:17.581   848   935 I mtkpower@impl: [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:126167
+03-14 19:44:17.581   848   935 I libPowerHal: [perfLockRel] hdl:126167, idx:5
+03-14 19:44:17.582   848   935 I libPowerHal: [PD] binder:1013_2 update cmd:400000 param:-1 pr:6
+03-14 19:44:17.582   848   935 I libPowerHal: [PD] binder:1013_2 update cmd:400100 param:-1 pr:6
+03-14 19:44:17.582   848   935 I libPowerHal: [PD] binder:1013_2 update cmd:1000000 param:-1 pr:6
+03-14 19:44:17.583   848   935 I libPowerHal: [recordCPUFreqInfo] set cluster[0] min(-1): -1 max(-1): -1 cluster[1] min(-1): -1 max(-1): -1
+03-14 19:44:17.583   848   935 I libPowerHal: [perfLockRel] Done for hdl : 126167
+03-14 19:44:17.760   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:17.763   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:17.767   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:17.784   872   872 I BufferQueueProducer: [StatusBar#96](this:0xb400007526042530,id:-1,api:0,p:-1,c:872) queueBuffer: fps=0.69 dur=1452.47 max=1452.47 min=1452.47
+03-14 19:44:17.787   830   830 I hwcomposer: [HWCDisplay] (0 updateFps():3663), (type:1, mode:2) fps:2.465241,dur:1622.56,max:1195.31,min:9.47  
+03-14 19:44:17.994  1519  3294 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcastMultiplePermissions:1304 android.content.Context.sendBroadcastMultiplePermissions:2522 com.android.server.TelephonyRegistry.broadcastServiceStateChanged:3701 com.android.server.TelephonyRegistry.notifyServiceStateForPhoneId:1763 com.android.internal.telephony.ITelephonyRegistry$Stub.onTransact:546 
+03-14 19:44:17.998  1519  3294 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcastMultiplePermissions:1337 com.android.server.TelephonyRegistry.broadcastServiceStateChanged:3706 com.android.server.TelephonyRegistry.notifyServiceStateForPhoneId:1763 com.android.internal.telephony.ITelephonyRegistry$Stub.onTransact:546 android.os.Binder.execTransactInternal:1505 
+03-14 19:44:18.002  1519  3294 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcastMultiplePermissions:1337 com.android.server.TelephonyRegistry.broadcastServiceStateChanged:3715 com.android.server.TelephonyRegistry.notifyServiceStateForPhoneId:1763 com.android.internal.telephony.ITelephonyRegistry$Stub.onTransact:546 android.os.Binder.execTransactInternal:1505 
+03-14 19:44:18.004  1519  3294 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcastMultiplePermissions:1337 com.android.server.TelephonyRegistry.broadcastServiceStateChanged:3721 com.android.server.TelephonyRegistry.notifyServiceStateForPhoneId:1763 com.android.internal.telephony.ITelephonyRegistry$Stub.onTransact:546 android.os.Binder.execTransactInternal:1505 
+03-14 19:44:18.011  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:18.012  1846  1846 I EmergencyButton: show = true
+03-14 19:44:18.018  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:18.020   813  1328 I netd    : tetherGetStats() -> {[TetherStatsParcel{iface: ccmni1, rxBytes: 42856, rxPackets: 625, txBytes: 49776, txPackets: 764, ifIndex: 0}, TetherStatsParcel{iface: ccmni2, rxBytes: 301907, rxPackets: 4096, txBytes: 337969, txPackets: 4677, ifIndex: 0}, TetherStatsParcel{iface: v4-ccmni1, rxBytes: 36932602, rxPackets: 15956, txBytes: 527535, txPackets: 8466, ifIndex: 0}, TetherStatsParcel{iface: v4-ccmni2, rxBytes: 2316993030, rxPackets: 970470, txBytes: 35480144, txPackets: 654314, ifIndex: 0}, TetherStatsParcel{iface: wlan0, rxBytes: 0, rxPackets: 0, txBytes: 0, txPackets: 0, ifIndex: 0}]} <3.05ms>
+03-14 19:44:18.777   846   926 I libPerfCtl: xgfGetFPS pid:1846 fps:-1
+03-14 19:44:18.982 15260 15276 I chbox:googleapp: Explicit concurrent mark compact GC freed 5103KB AllocSpace bytes, 124(2480KB) LOS objects, 24% free, 24MB/32MB, paused 1.429ms,8.567ms total 351.474ms
+03-14 19:44:19.230  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:19.230  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:19.231  1519  1668 I ActivityManager: Killing 28825:com.android.settings/u999s1000 (adj 985): empty #11
+03-14 19:44:19.233  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:19.233  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:19.235   813  1328 I netd    : tetherGetStats() -> {[TetherStatsParcel{iface: ccmni1, rxBytes: 42856, rxPackets: 625, txBytes: 49776, txPackets: 764, ifIndex: 0}, TetherStatsParcel{iface: ccmni2, rxBytes: 301907, rxPackets: 4096, txBytes: 337969, txPackets: 4677, ifIndex: 0}, TetherStatsParcel{iface: v4-ccmni1, rxBytes: 36932602, rxPackets: 15956, txBytes: 527535, txPackets: 8466, ifIndex: 0}, TetherStatsParcel{iface: v4-ccmni2, rxBytes: 2316993030, rxPackets: 970470, txBytes: 35480144, txPackets: 654314, ifIndex: 0}, TetherStatsParcel{iface: wlan0, rxBytes: 0, rxPackets: 0, txBytes: 0, txPackets: 0, ifIndex: 0}]} <3.22ms>
+03-14 19:44:19.269  1519  1615 I libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_99901000/pid_28825
+03-14 19:44:19.270   814   814 I Zygote  : Process 28825 exited due to signal 9 (Killed)
+03-14 19:44:19.270  1519  1599 W IPCThreadState: Sending oneway calls to frozen process.
+03-14 19:44:19.272  1519  1668 I mtkpower_client: [PowerHal_Wrap_notifyAppState] com.android.settings/com.android.settings pid=28825 activityId:28825 state:3
+03-14 19:44:19.272   846   846 I vendor.mediatek.hardware.mtkpower_applist-service.mediatek: packName: com.android.settings actName: com.android.settings pid: 28825 activityId: 28825 uid: 99901000 state: 3
+03-14 19:44:19.272   846   846 I MTK_APPList: [notifyAPPstate] com.android.settings/com.android.settings, pid=28825, activityId=28825, uid=99901000, state:DEAD, fps:-1, win:1
+03-14 19:44:19.272   846   846 I MTK_APPList: [notifyAPPstate] multi_resumed_app_count: 2
+03-14 19:44:19.272   846   846 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.pri.smartfloatball/com.pri.smartfloatball._193195535, pid:4762, activityId:-1, fps:-1, isMultiWindow:0
+03-14 19:44:19.272   846   846 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[1] com.example.periodtracker/com.example.periodtracker.OnboardingActivity, pid:29134, activityId:219619567, fps:-1, isMultiWindow:0
+03-14 19:44:19.272   846   846 I MTK_APPList: [getForegroundAPPCount] 2
+03-14 19:44:19.272   846   846 I MTK_APPList: [notifyAPPstate] pack:com.android.settings, pid:28825, STATE_DEAD
+03-14 19:44:19.272   846   846 I MTK_APPList: [notifyNetdUID] 10644
+03-14 19:44:19.273   846   846 I MTK_APPList: [notifyPID] 29134
+03-14 19:44:19.273   848   935 I libPowerHal: [perfSetSysInfo] pid type:24, 29134
+03-14 19:44:19.290 15260 15276 I chbox:googleapp: Explicit concurrent mark compact GC freed 412KB AllocSpace bytes, 0(0B) LOS objects, 25% free, 24MB/32MB, paused 1.466ms,7.947ms total 305.303ms
+03-14 19:44:19.291 15260 15276 I app_process64: Native memory cannot be purged, Android API level < 28.
+03-14 19:44:19.476  1846  1995 I NetworkController.MobileSignalController(1)(0): getOperatorIconId iconKey = 20_Plus - isNrNetWork() = true - isShow5GPP = false
+03-14 19:44:19.572   872  1289 E SurfaceFlinger: MtkDuration override mode is disabled
+03-14 19:44:19.572   872  1289 I PowerHalWrapper: updateFps(): 60
+03-14 19:44:19.572   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:19.576   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:19.576   830   830 I hwcomposer: [HWCDisplay] (0 setActiveConfigWithConstraints():4110), config:0  
+03-14 19:44:19.577   830   830 I hwcomposer: [HWCDisplay] (0 setActiveConfigWithConstraints():4160), now 263156979214299, diff 360692, estimated_applied_time 8333333 queued_size:0  
+03-14 19:44:19.579   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:19.581   830   830 I hwcomposer: [HWCDisplay] (0 updateFps():3663), (type:1, mode:2) fps:0.557476,dur:1793.80,max:1793.80,min:1793.80  
+03-14 19:44:19.583   872   872 I PowerHalWrapper: updateFps(): 60
+03-14 19:44:19.584   872   872 I PowerHalWrapper: updateFps(): 60
+03-14 19:44:19.585  1519  1601 I DisplayDeviceRepository: Display device changed render timings: "Built-in Screen", renderFrameRate=60.0, presentationDeadlineNanos=20600000, appVsyncOffsetNanos=13800001
+03-14 19:44:19.590   830  1296 I hwcomposer: [HWCDisplay] (0 updateAppliedConfigState():4356), applied config complete[idx:263156987547632, config:0]  
+03-14 19:44:19.594  1519  1601 W IPCThreadState: Sending oneway calls to frozen process.
+03-14 19:44:19.780   846   926 I libPerfCtl: xgfGetFPS pid:1846 fps:-1
+03-14 19:44:20.500 27627 27634 I WifiHAL : feature_set=0x8488341a
+03-14 19:44:20.510   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:20.514   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:20.517   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:20.543   872   872 I BufferQueueProducer: [StatusBar#96](this:0xb400007526042530,id:-1,api:0,p:-1,c:872) queueBuffer: fps=0.36 dur=2759.46 max=2759.46 min=2759.46
+03-14 19:44:20.782   846   926 I libPerfCtl: xgfGetFPS pid:1846 fps:-1
+03-14 19:44:21.600  1846  1846 I PowerUI : onReceive: mBatteryLevel = 46:plugged=trueisShutDialogShow:falseON:false
+03-14 19:44:21.770   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:21.773   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:21.777   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:21.802   872   872 I BufferQueueProducer: [StatusBar#96](this:0xb400007526042530,id:-1,api:0,p:-1,c:872) queueBuffer: fps=0.79 dur=1258.72 max=1258.72 min=1258.72
+03-14 19:44:21.805   830   830 I hwcomposer: [HWCDisplay] (0 updateFps():3663), (type:1, mode:2) fps:1.348792,dur:2224.21,max:1258.74,min:4.85  
+03-14 19:44:22.305  8068  8068 I wpa_supplicant: wpa_driver_nl80211_driver_cmd: wlan1 recv cmd BTCOEXMODE 1
+03-14 19:44:22.306  8068  8068 I wpa_supplicant: wpa_driver_nl80211_driver_cmd: wlan1 recv cmd SETSUSPENDMODE 0
+03-14 19:44:22.307  8068  8068 I wpa_supplicant: wpa_driver_nl80211_driver_cmd: ret = 0 used = 2 total = 512 buf = 
+03-14 19:44:22.450  8068  8068 I wpa_supplicant: wpa_driver_nl80211_driver_cmd: wlan1 recv cmd BTCOEXMODE 2
+03-14 19:44:22.461  1519  1735 I WifiClientModeImpl[673630460:wlan1]: Update current security type to 2
+03-14 19:44:22.475  8948  8956 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+03-14 19:44:22.475  8948  8956 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+03-14 19:44:22.478  1519  1735 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendStickyBroadcast:1683 com.android.server.wifi.ClientModeImpl.sendNetworkChangeBroadcast:3314 com.android.server.wifi.ClientModeImpl.lambda$sendNetworkChangeBroadcastWithCurrentState$16:3291 com.android.server.wifi.ClientModeImpl.$r8$lambda$Mjx94RT82nKyrzK5lEIlrXrNMhg:0 com.android.server.wifi.ClientModeImpl$$ExternalSyntheticLambda13.send:0 
+03-14 19:44:22.479 28675 28796 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[4d3f8ed4-1d6a]>Handler" thread_id=1515 ]
+03-14 19:44:22.480 28675 28732 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=1508 ]
+03-14 19:44:22.487  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:22.671 29134 29139 W e.periodtracker: Cleared Reference was only reachable from finalizer (only reported once)
+03-14 19:44:22.681 29134 29139 W e.periodtracker: userfaultfd: MOVE ioctl seems unsupported: Connection timed out
+03-14 19:44:22.701 29134 29139 I e.periodtracker: Background concurrent mark compact GC freed 26MB AllocSpace bytes, 0(0B) LOS objects, 89% free, 2946KB/26MB, paused 375us,8.836ms total 85.141ms
+03-14 19:44:22.792   846   926 I libPerfCtl: xgfGetFPS pid:1846 fps:-1
+03-14 19:44:22.945  1519  1668 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcastMultiplePermissions:1304 android.content.Context.sendBroadcastMultiplePermissions:2522 com.android.server.TelephonyRegistry.broadcastServiceStateChanged:3701 com.android.server.TelephonyRegistry.notifyServiceStateForPhoneId:1763 com.android.internal.telephony.ITelephonyRegistry$Stub.onTransact:546 
+03-14 19:44:22.949  1519  1668 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcastMultiplePermissions:1337 com.android.server.TelephonyRegistry.broadcastServiceStateChanged:3706 com.android.server.TelephonyRegistry.notifyServiceStateForPhoneId:1763 com.android.internal.telephony.ITelephonyRegistry$Stub.onTransact:546 android.os.Binder.execTransactInternal:1505 
+03-14 19:44:22.954  1519  1668 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcastMultiplePermissions:1337 com.android.server.TelephonyRegistry.broadcastServiceStateChanged:3715 com.android.server.TelephonyRegistry.notifyServiceStateForPhoneId:1763 com.android.internal.telephony.ITelephonyRegistry$Stub.onTransact:546 android.os.Binder.execTransactInternal:1505 
+03-14 19:44:22.956  1519  1668 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcastMultiplePermissions:1337 com.android.server.TelephonyRegistry.broadcastServiceStateChanged:3721 com.android.server.TelephonyRegistry.notifyServiceStateForPhoneId:1763 com.android.internal.telephony.ITelephonyRegistry$Stub.onTransact:546 android.os.Binder.execTransactInternal:1505 
+03-14 19:44:22.963  1846  1846 I EmergencyButton: show = true
+03-14 19:44:22.963  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:22.965   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:22.967  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:22.968   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:22.972   813  1328 I netd    : tetherGetStats() -> {[TetherStatsParcel{iface: ccmni1, rxBytes: 42856, rxPackets: 625, txBytes: 49776, txPackets: 764, ifIndex: 0}, TetherStatsParcel{iface: ccmni2, rxBytes: 301907, rxPackets: 4096, txBytes: 337969, txPackets: 4677, ifIndex: 0}, TetherStatsParcel{iface: v4-ccmni1, rxBytes: 36932602, rxPackets: 15956, txBytes: 527535, txPackets: 8466, ifIndex: 0}, TetherStatsParcel{iface: v4-ccmni2, rxBytes: 2316993030, rxPackets: 970470, txBytes: 35480144, txPackets: 654314, ifIndex: 0}, TetherStatsParcel{iface: wlan0, rxBytes: 0, rxPackets: 0, txBytes: 0, txPackets: 0, ifIndex: 0}]} <3.94ms>
+03-14 19:44:22.980  8948 17753 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=true, isWifiConnected=true)
+03-14 19:44:22.984  8948 29103 I FrewleTileCacheManagerV: (REDACTED) Fetched %d AP models from cache
+03-14 19:44:23.315  1846  1995 I NetworkController.MobileSignalController(1)(0): getOperatorIconId iconKey = 20_Plus - isNrNetWork() = true - isShow5GPP = false
+03-14 19:44:23.317  2094  2094 W AlarmManager: Unrecognized alarm listener com.android.internal.telephony.data.AutoDataSwitchController$$ExternalSyntheticLambda0@dac35db
+03-14 19:44:23.537 27627 27634 I WifiHAL : feature_set=0x8488341a
+03-14 19:44:23.547 28675 28732 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=1508 ]
+03-14 19:44:23.548 28675 28796 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[4d3f8ed4-1d6a]>Handler" thread_id=1515 ]
+03-14 19:44:23.559  8948  9645 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+03-14 19:44:23.560  8948  9645 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+03-14 19:44:23.794   846   926 I libPerfCtl: xgfGetFPS pid:1846 fps:-1
+03-14 19:44:23.859 16052 16052 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdownVoiceInternal():148 shutdownVoiceInternal()
+03-14 19:44:23.860 16052 16052 W NotificationCenter: NotificationCenter.unregisterListener():480 Listener iro@8a80f64 was not registered for notification class onz
+03-14 19:44:24.053  8948 17124 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=true, isWifiConnected=true)
+03-14 19:44:24.797   846   926 I libPerfCtl: xgfGetFPS pid:1846 fps:-1
+03-14 19:44:24.868  1016  1016 I thermal_repeater: [recvMdThermalInfo] ret=27, strLen=127,  4, 42, -9, 0, 32767, 14080
+03-14 19:44:25.540  1519  1668 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcastMultiplePermissions:1304 android.content.Context.sendBroadcastMultiplePermissions:2522 com.android.server.TelephonyRegistry.broadcastServiceStateChanged:3701 com.android.server.TelephonyRegistry.notifyServiceStateForPhoneId:1763 com.android.internal.telephony.ITelephonyRegistry$Stub.onTransact:546 
+03-14 19:44:25.543  1519  1668 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcastMultiplePermissions:1337 com.android.server.TelephonyRegistry.broadcastServiceStateChanged:3706 com.android.server.TelephonyRegistry.notifyServiceStateForPhoneId:1763 com.android.internal.telephony.ITelephonyRegistry$Stub.onTransact:546 android.os.Binder.execTransactInternal:1505 
+03-14 19:44:25.547  1519  1668 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcastMultiplePermissions:1337 com.android.server.TelephonyRegistry.broadcastServiceStateChanged:3715 com.android.server.TelephonyRegistry.notifyServiceStateForPhoneId:1763 com.android.internal.telephony.ITelephonyRegistry$Stub.onTransact:546 android.os.Binder.execTransactInternal:1505 
+03-14 19:44:25.550  1519  1668 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcastMultiplePermissions:1337 com.android.server.TelephonyRegistry.broadcastServiceStateChanged:3721 com.android.server.TelephonyRegistry.notifyServiceStateForPhoneId:1763 com.android.internal.telephony.ITelephonyRegistry$Stub.onTransact:546 android.os.Binder.execTransactInternal:1505 
+03-14 19:44:25.556  1846  1846 I EmergencyButton: show = true
+03-14 19:44:25.557  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:25.558   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:25.562   830  1255 I hwcomposer: [DRMDEV] (0:114) failed to waitNextVsync: -1  
+03-14 19:44:25.564  1519  1599 E ApplicationHelper: Fail to get PackageManager
+03-14 19:44:25.570   813  1328 I netd    : tetherGetStats() -> {[TetherStatsParcel{iface: ccmni1, rxBytes: 42856, rxPackets: 625, txBytes: 49776, txPackets: 764, ifIndex: 0}, TetherStatsParcel{iface: ccmni2, rxBytes: 301907, rxPackets: 4096, txBytes: 337969, txPackets: 4677, ifIndex: 0}, TetherStatsParcel{iface: v4-ccmni1, rxBytes: 36932602, rxPackets: 15956, txBytes: 527535, txPackets: 8466, ifIndex: 0}, TetherStatsParcel{iface: v4-ccmni2, rxBytes: 2316993030, rxPackets: 970470, txBytes: 35480144, txPackets: 654314, ifIndex: 0}, TetherStatsParcel{iface: wlan0, rxBytes: 0, rxPackets: 0, txBytes: 0, txPackets: 0, ifIndex: 0}]} <6.11ms>
+03-14 19:44:25.798   872   872 I BufferQueueProducer: [StatusBar#96](this:0xb400007526042530,id:-1,api:0,p:-1,c:872) queueBuffer: fps=0.25 dur=3996.13 max=3996.13 min=3996.13
+03-14 19:44:25.801   830   830 I hwcomposer: [HWCDisplay] (0 updateFps():3663), (type:1, mode:2) fps:0.250235,dur:3996.24,max:3996.24,min:3996.24  

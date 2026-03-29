@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="👤 Profile Setup" android:textSize="24sp" android:textStyle="bold"
+            android:textColor="#2D2D3A" android:layout_marginBottom="6dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Set up your personal details" android:textSize="13sp"
+            android:textColor="#8E8E9A" android:layout_marginBottom="24dp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg"
+            android:elevation="4dp" android:padding="22dp" android:layout_marginBottom="22dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Name" android:textSize="13sp" android:textStyle="bold"
+                android:textColor="#2D2D3A" android:layout_marginBottom="8dp" />
+            <EditText android:id="@+id/profileName" android:layout_width="match_parent"
+                android:layout_height="48dp" android:hint="Your name"
+                android:background="@drawable/edittext_bg" android:textSize="15sp"
+                android:layout_marginBottom="16dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Age" android:textSize="13sp" android:textStyle="bold"
+                android:textColor="#2D2D3A" android:layout_marginBottom="8dp" />
+            <EditText android:id="@+id/profileAge" android:layout_width="match_parent"
+                android:layout_height="48dp" android:hint="Your age" android:inputType="number"
+                android:background="@drawable/edittext_bg" android:textSize="15sp"
+                android:layout_marginBottom="16dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Default Cycle Length (days)" android:textSize="13sp" android:textStyle="bold"
+                android:textColor="#2D2D3A" android:layout_marginBottom="8dp" />
+            <EditText android:id="@+id/profileCycleLength" android:layout_width="match_parent"
+                android:layout_height="48dp" android:hint="e.g. 28" android:inputType="number"
+                android:background="@drawable/edittext_bg" android:textSize="15sp" />
+        </LinearLayout>
+
+        <Button android:id="@+id/profileSaveBtn" android:layout_width="match_parent" android:layout_height="54dp"
+            android:text="Save Profile" android:textAllCaps="false" android:textSize="17sp"
+            android:textColor="#FFFFFF" android:background="@drawable/btn_primary_bg" android:elevation="6dp" />
+    </LinearLayout>
+</ScrollView>

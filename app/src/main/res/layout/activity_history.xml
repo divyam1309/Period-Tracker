@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="📊 Cycle History" android:textSize="24sp" android:textStyle="bold"
+            android:textColor="#2D2D3A" android:layout_marginBottom="18dp" />
+        <TextView android:id="@+id/emptyText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="No periods logged yet." android:textSize="14sp" android:textColor="#8E8E9A"
+            android:textAlignment="center" android:visibility="gone" android:padding="40dp" />
+        <LinearLayout android:id="@+id/historyContainer" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>
